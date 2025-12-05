@@ -1,0 +1,88 @@
+@reference "./globals.css";
+
+/* Tiptap Editor Styles */
+.ProseMirror {
+  @apply outline-none min-h-[500px] p-4;
+}
+
+.ProseMirror h1 {
+  @apply scroll-m-20 text-4xl font-extrabold tracking-tight text-balance mt-8 mb-4;
+}
+
+.ProseMirror h2 {
+  @apply scroll-m-20 border-b pb-2 text-3xl font-semibold tracking-tight transition-colors first:mt-0 mt-10 mb-4;
+}
+
+.ProseMirror h3 {
+  @apply scroll-m-20 text-2xl font-semibold tracking-tight mt-8 mb-4;
+}
+
+.ProseMirror h4 {
+  @apply scroll-m-20 text-xl font-semibold tracking-tight mt-6 mb-4;
+}
+
+.ProseMirror p {
+  @apply leading-7 [&:not(:first-child)]:mt-6;
+}
+
+.ProseMirror blockquote {
+  @apply mt-6 border-l-2 pl-6 italic;
+}
+
+.ProseMirror ul {
+  @apply my-6 ml-6 list-disc [&>li]:mt-2;
+}
+
+.ProseMirror ol {
+  @apply my-6 ml-6 list-decimal [&>li]:mt-2;
+}
+
+.ProseMirror li {
+  @apply mt-2;
+}
+
+.ProseMirror pre {
+  @apply bg-muted p-4 rounded-lg overflow-x-auto my-6;
+}
+
+.ProseMirror code {
+  @apply bg-muted relative rounded px-[0.3rem] py-[0.2rem] font-mono text-sm font-semibold;
+}
+
+.ProseMirror pre code {
+  @apply bg-transparent p-0 text-sm font-mono;
+}
+
+.ProseMirror a {
+  @apply text-primary font-medium underline underline-offset-4 cursor-pointer;
+}
+
+.ProseMirror img {
+  @apply rounded-md border my-6;
+}
+
+.ProseMirror table {
+  @apply w-full my-6;
+}
+
+.ProseMirror tr {
+  @apply even:bg-muted m-0 border-t p-0;
+}
+
+.ProseMirror th {
+  @apply border px-4 py-2 text-left font-bold;
+}
+
+.ProseMirror td {
+  @apply border px-4 py-2 text-left;
+}
+
+.ProseMirror th[align="center"],
+.ProseMirror td[align="center"] {
+  @apply text-center;
+}
+
+.ProseMirror th[align="right"],
+.ProseMirror td[align="right"] {
+  @apply text-right;
+}
